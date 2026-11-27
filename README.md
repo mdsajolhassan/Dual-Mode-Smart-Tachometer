@@ -8,7 +8,7 @@ An Arduino Uno-based contactless digital tachometer featuring a 1.3" SH1106 OLED
   * **Live Mode:** Shows real-time RPM, Peak/Max RPM, and a live speed progress bar.
   * **30s Graph Mode:** Plots a real-time 30-second scrolling line graph of RPM fluctuations.
 * **Safe Speed Range Alerts (500 – 1500 RPM):**
-  * **Normal (500–2000 RPM):** Green LED ON, live speed bar active.
+  * **Normal (500–1500 RPM):** Green LED ON, live speed bar active.
   * **Slow Speed (< 500 RPM):** Red LED + Buzzer alert with `! WARNING: SLOW SPEED !`.
   * **Overspeed (> 1500 RPM):** Red LED + Buzzer alert with `! WARNING: OVERSPEED !`.
 * **Two-Button Control:**
